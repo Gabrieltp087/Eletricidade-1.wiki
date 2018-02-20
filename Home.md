@@ -8,22 +8,24 @@ LISTA 1
 2-a)Io = 80A e Ig = 100A
   b)80KW.
 
-3-a)Vo = 10v e Io = 10A
+3-P= 80w
+
+4-a)Vo = 10v e Io = 10A
   b)60w
   c)2,4Kw
 
-4- a)R = 16
+5- a)R = 16
    b)R = 6
 
-5- a)R = 27 e P = 768w
+6- a)R = 27 e P = 768w
    b)R = 10 e P = 40w
    c)R = 240 e P = 864w
 
-6- a)I2 = 0
+7- a)I2 = 0
    b)I1 = 0,0000144
    c)Io = 0,0000576
 
-7- 
+8- 
 
 9- Vo = 300v e Vg = 1050v
 
